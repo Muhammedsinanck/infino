@@ -8,7 +8,8 @@
 use std::sync::Arc;
 
 use arrow_array::{
-    Array, ArrayRef, LargeStringArray, RecordBatch, builder::ListBuilder, builder::StringBuilder,
+    Array, ArrayRef, LargeStringArray, RecordBatch,
+    builder::{ListBuilder, StringBuilder},
 };
 use arrow_schema::{DataType, Field, Schema};
 use infino::{
